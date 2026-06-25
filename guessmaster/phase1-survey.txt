@@ -1,0 +1,12 @@
+PHASE 1 - Server Survey Report
+Date: June 25 2026
+Engineer: David Agbaraoluwa 
+
+Server Location: /home/david-agbaraoluwa
+Game Files: /home/david-agbaraoluwa/html
+Apache Status: Active and Running
+CPU Count: confirmed
+Memory: confirmed
+Disk: confirmed
+
+Survey Complete.
