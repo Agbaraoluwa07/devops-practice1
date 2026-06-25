@@ -1,0 +1,16 @@
+PHASE 4 - Backup Script Report
+Date: June 25 2026
+Engineer: David Agbaraoluwa
+
+Backup Script: guessmaster_backup.sh
+Location: /home/david-agbaraoluwa/projects/backups/
+Backup Destination: /home/david-agbaraoluwa/projects/backups/
+Naming Convention: guessmaster_backup_YYYY-MM-DD_HH-MM-SS
+
+Script Features:
+- Automatic timestamp on every backup
+- Loops through all 4 game files
+- Confirms each file backed up
+- Shows final backup location
+
+Backup Setup Complete.
