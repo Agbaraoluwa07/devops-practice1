@@ -1,0 +1,10 @@
+PHASE 3 - Serve Security Report
+Date: June 25 2026
+Engineer: David Agbaraoluwa
+
+File Permissions Set:
+- Game files (html folder): 644 - owner read/write, others read only
+- Shell scripts: 755 - owner read/write/execute, others read/execute only
+- File owner: david-agbaraoluwa
+
+Security Setup Complete.
